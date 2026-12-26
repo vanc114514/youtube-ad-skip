@@ -1,0 +1,7 @@
+.tools/
+.signing/
+build/
+dist/
+*.jks
+*.keystore
+*.p12
