@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YT 自动跳过广告</string>
+    <string name="description">在 YouTube 前台播放时，自动点击已可用的跳过广告按钮。</string>
+    <string-array name="scope">
+        <item>com.google.android.youtube</item>
+    </string-array>
+</resources>
